@@ -1,0 +1,717 @@
+{
+  "resumes": [
+    {
+      "personalDetails": {
+        "name": "a",
+        "jobTitle": "b",
+        "location": "c",
+        "email": "d",
+        "phone": "e",
+        "github": "f",
+        "linkedIn": "g",
+        "portfolio": "h"
+      },
+      "education": {
+        "course": "i",
+        "college": "j",
+        "university": "k",
+        "year": "l"
+      },
+      "experience": {
+        "job": "m",
+        "company": "n",
+        "location": "o",
+        "duration": "p"
+      },
+      "skills": [
+        "REACT",
+        "ANGULAR",
+        "MONGODB",
+        "EXPRESS",
+        "NODE",
+        "GIT"
+      ],
+      "summary": "I'm a passionate full stack developer with hands on experience in React,Node and MEARN stack developer",
+      "id": 1
+    },
+    {
+      "personalDetails": {
+        "name": "Swathi Suresh",
+        "jobTitle": "Web developer",
+        "location": "Thrissur",
+        "email": "swathisuresh145@gmail.com",
+        "phone": "7025388687",
+        "github": "lala",
+        "linkedIn": "lala",
+        "portfolio": "lala"
+      },
+      "education": {
+        "course": "Mearn full stack",
+        "college": "GECI",
+        "university": "APJAKTU2025",
+        "year": "2025"
+      },
+      "experience": {
+        "job": "Intern",
+        "company": "xyz",
+        "location": "kochi",
+        "duration": "5 months"
+      },
+      "skills": [
+        "REACT",
+        "ANGULAR",
+        "NODE",
+        "EXPRESS",
+        "JAVASCRIPT",
+        "GIT"
+      ],
+      "summary": "I'm a passionate full stack developer with hands on experience in React,Node ghsdgfdgfstftystyghdvbdbhsdgh nhfbhugfugfuf hghwfdtywfdyuwgdy",
+      "id": 2
+    },
+    {
+      "personalDetails": {
+        "name": "ss",
+        "jobTitle": "aa",
+        "location": "aa",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 3
+    },
+    {
+      "personalDetails": {
+        "name": "gayathri",
+        "jobTitle": "full stack developer",
+        "location": "kakkanad",
+        "email": "gaya@gmail.com",
+        "phone": "6282450741",
+        "github": "www.github.com",
+        "linkedIn": "www.linkedIn.com",
+        "portfolio": "www.gayathri.com"
+      },
+      "education": {
+        "course": "mearn stack development",
+        "college": "GECI",
+        "university": "KTU",
+        "year": "2025"
+      },
+      "experience": {
+        "job": "Intern",
+        "company": "Google",
+        "location": "Thrissur",
+        "duration": "1 week"
+      },
+      "skills": [
+        "REACT",
+        "ANGULAR",
+        "NODE",
+        "EXPRESS",
+        "JAVASCRIPT",
+        "GIT"
+      ],
+      "summary": "I am passionate full stack web developer with skills in react, angular, node, express,js,and git",
+      "id": 4
+    },
+    {
+      "personalDetails": {
+        "name": "Sara",
+        "jobTitle": "Data scientist",
+        "location": "Tvm",
+        "email": "sara@gmail.com",
+        "phone": "4567891586",
+        "github": "www.github.com",
+        "linkedIn": "www.linkedIn.com",
+        "portfolio": "www.sara.com"
+      },
+      "education": {
+        "course": "Data Science",
+        "college": "GECB",
+        "university": "KTU",
+        "year": "2023"
+      },
+      "experience": {
+        "job": "Job",
+        "company": "Reflections",
+        "location": "TVM",
+        "duration": "5 months"
+      },
+      "skills": [
+        "matplotlib",
+        "python"
+      ],
+      "summary": "I am a passionate data scientist with enhanced experience in python",
+      "id": 5
+    },
+    {
+      "personalDetails": {
+        "name": "Anu",
+        "jobTitle": "Developer",
+        "location": "TSR",
+        "email": "anu@gmail.com",
+        "phone": "1546987562",
+        "github": "www.github.com",
+        "linkedIn": "www.linkedIn.com",
+        "portfolio": "www.anu.com"
+      },
+      "education": {
+        "course": "information technology",
+        "college": "GECT",
+        "university": "KTU",
+        "year": "2024"
+      },
+      "experience": {
+        "job": "Intern",
+        "company": "NEST",
+        "location": "TVM",
+        "duration": "4 years"
+      },
+      "skills": [
+        "REACT",
+        "ANGULAR",
+        "NODE",
+        "EXPRESS"
+      ],
+      "summary": "I'm a passionate full stack developer with hands on experience in React,Node",
+      "id": 6
+    },
+    {
+      "personalDetails": {
+        "name": "Sona",
+        "jobTitle": "developer",
+        "location": "PKD",
+        "email": "sona@gmail.com",
+        "phone": "4569852367",
+        "github": "www.github.com",
+        "linkedIn": "www.linkedin.com",
+        "portfolio": "www.sona.com"
+      },
+      "education": {
+        "course": "mearn full stack web development",
+        "college": "GECI",
+        "university": "APJAKTU",
+        "year": "2025"
+      },
+      "experience": {
+        "job": "Intern",
+        "company": "Reflections",
+        "location": "TVM",
+        "duration": "6 months"
+      },
+      "skills": [
+        "JAVASCRIPT",
+        "REACT",
+        "TAILWIND",
+        "EXPRESS",
+        "MONGODB"
+      ],
+      "summary": "I'm a passionate full stack developer with hands on experience in React,Node ",
+      "id": 7
+    },
+    {
+      "personalDetails": {
+        "name": "ajkashhjs",
+        "jobTitle": "sdcsad",
+        "location": "asdsa",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 8
+    },
+    {
+      "personalDetails": {
+        "name": "aaaa",
+        "jobTitle": "aaa",
+        "location": "aa",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 9
+    },
+    {
+      "personalDetails": {
+        "name": "rrr",
+        "jobTitle": "rr",
+        "location": "rr",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 10
+    },
+    {
+      "personalDetails": {
+        "name": "a",
+        "jobTitle": "a",
+        "location": "a",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 11
+    },
+    {
+      "personalDetails": {
+        "name": "a",
+        "jobTitle": "aaaa",
+        "location": "aaaa",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 12
+    },
+    {
+      "personalDetails": {
+        "name": "ss",
+        "jobTitle": "sss",
+        "location": "ss",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 13
+    },
+    {
+      "personalDetails": {
+        "name": "juyut",
+        "jobTitle": "hkhkhk",
+        "location": "mhyuyt",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 14
+    },
+    {
+      "personalDetails": {
+        "name": "mm",
+        "jobTitle": "mm",
+        "location": "mm",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 15
+    },
+    {
+      "personalDetails": {
+        "name": "a",
+        "jobTitle": "a",
+        "location": "a",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 16
+    },
+    {
+      "personalDetails": {
+        "name": "aa",
+        "jobTitle": "a",
+        "location": "a",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 17
+    },
+    {
+      "personalDetails": {
+        "name": "a",
+        "jobTitle": "a",
+        "location": "a",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 18
+    },
+    {
+      "personalDetails": {
+        "name": "a",
+        "jobTitle": "a",
+        "location": "a",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 19
+    },
+    {
+      "personalDetails": {
+        "name": "b",
+        "jobTitle": "b",
+        "location": "b",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 20
+    },
+    {
+      "personalDetails": {
+        "name": "z",
+        "jobTitle": "zz",
+        "location": "z",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 21
+    },
+    {
+      "personalDetails": {
+        "name": "mamamamam",
+        "jobTitle": "mamamamam",
+        "location": "mamamamam",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 22
+    },
+    {
+      "personalDetails": {
+        "name": "jntjtj",
+        "jobTitle": "gvfh",
+        "location": "gtrthtr",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 23
+    },
+    {
+      "personalDetails": {
+        "name": "lala",
+        "jobTitle": "lala",
+        "location": "lala",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "html"
+      ],
+      "summary": "",
+      "id": 24
+    },
+    {
+      "personalDetails": {
+        "name": "lala",
+        "jobTitle": "lala",
+        "location": "lala",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 25
+    }
+  ],
+  "history": []
+}
